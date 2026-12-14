@@ -25,3 +25,6 @@ study time, and academic responsibilities.
 
 The goal is to help students manage their time and
 complete their assignments before the deadline.
+
+Gael Solis Hernandez
+gaelsolis626@gmail.com
